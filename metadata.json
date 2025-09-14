@@ -1,0 +1,7 @@
+{
+  "name": "SpeakUp AI Coach",
+  "description": "An AI-powered English speaking partner to help you practice conversation, correct your mistakes, and build confidence.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
